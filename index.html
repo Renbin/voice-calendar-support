@@ -3,8 +3,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>语音日历 · 使用帮助与隐私政策</title>
 <style>
-body{margin:0 auto;padding:32px 24px 80px;max-width:700px;font:17px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#152333;background:#f4f7fc}nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-weight:600}a{color:#065fae;text-underline-offset:4px}header{margin:36px 0 22px;padding:26px 30px 30px;background:linear-gradient(140deg,#0564bd,#103158);color:white;border-radius:24px}header p{color:#e0f5ff;margin:0}h1,h2,h3{line-height:1.48}h1{font-size:clamp(27px,6vw,38px);margin:12px 0}h2{margin:38px 0 14px}h3{margin:22px 0 4px;font-size:18px}p{margin:6px 0 15px}section{border-top:1px solid #c8d7ee;margin-top:34px}small{color:#526578}strong{font-weight:650}
-a{overflow-wrap:anywhere}body{overflow-wrap:anywhere}h2,section{scroll-margin-top:20px}header a{color:white}nav{align-items:center}
+:root{color-scheme:dark;--canvas:#101113;--surface:#1c1d20;--ink:#f7f5ef;--muted:#aeaeb2;--gold:#e4c58e}
+body{margin:0 auto;padding:32px 24px 80px;max-width:700px;font:17px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--ink);background:var(--canvas);overflow-wrap:anywhere}
+nav{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px;font-weight:600}
+a{color:var(--gold);text-underline-offset:4px}
+header{margin:36px 0 22px;padding:26px 30px 30px;background:var(--surface);border-radius:24px}
+header p{color:var(--ink);margin:0}
+header p:first-child,h2{color:var(--gold)}
+h1,h2,h3{line-height:1.48}
+h1{font-size:clamp(27px,6vw,38px);margin:12px 0}
+h2{margin:38px 0 14px}
+h3{margin:22px 0 4px;font-size:18px}
+p{margin:6px 0 15px}
+section{border-top:1px solid #3a3a3e;margin-top:34px}
+small{color:var(--muted)}
+strong{font-weight:650}
+h2,section{scroll-margin-top:20px}
 </style></head><body>
 <nav><span>语音日历</span><a href="#support">使用帮助</a><a href="privacy.html">隐私政策</a></nav>
 <header><p>语音日历　·　iPhone</p><h1>说出日程，一次记下几件事。</h1>
@@ -12,23 +26,36 @@ a{overflow-wrap:anywhere}body{overflow-wrap:anywhere}h2,section{scroll-margin-to
 <main>
 <h2 id="support">使用帮助</h2>
 <h3>怎么用语音添加日程？</h3>
-<p>点日历下方的「语音记日程」，按提示允许麦克风和语音识别。说完点「停止录音」，检查转写文字，再点「核对日程」。可逐条改标题、日期和时间，移除不需要的日程后一起保存。说多件事时可以稍作停顿，或者用“然后”连接。</p>
+<p>点「语音记日程」。1.1 版首次使用时，选「同意并开始」使用讯飞在线听写，或选「仅用本机」。按提示授权，说完点「停止录音」，再点「核对日程」。逐条修改后一起保存。</p>
 <h3>为什么无法识别或时间不对？</h3>
-<p>语音功能需要设备支持本机普通话识别。若暂时不可用，可点键盘输入日期和事项，或点右上角加号手动添加。尽量说明日期及上下午，例如“下周一下午三点半开会”。只说日期时会建议全天。两条日程首次发生时间有重叠时，核对页会显示提示。冲突检查仅使用本应用内的日程和当前草稿。</p>
+<p>从 1.1 起，试着说“明天下午三点开会，四点半取快递”。如果第二件事沿用了下午，核对页会提示你，可以点「改为上午」或直接调整时间。只说“明天下午开会”时，建议时间也可以修改。请确认日期和时间后再保存。</p>
+<p>讯飞听写需要联网，本机听写需要设备支持普通话识别。也可以点键盘输入，或点加号手动添加。核对页会提示与当前草稿或应用内已有日程的时间冲突。</p>
 <h3>如何设置提醒或修改日程？</h3>
 <p>点日程进入编辑，展开时长、重复与提醒设置。需要提醒时，请允许系统通知。全天日程的提醒以当天上午九点为基准。重复日程的编辑和删除作用于整组。</p>
 <h3>可以另存到系统日历吗？</h3>
 <p>长按已保存的日程，选择「另存到系统日历」，在系统页面确认内容和目标日历后保存。这是独立副本，后续修改和删除需要分别操作。</p>
 <h3>怎样删除数据？</h3>
 <p>长按日程选择删除并确认。删除应用会移除本地应用数据。另存至系统日历的副本、设备备份中的数据由用户通过对应服务管理。</p>
+<h3>怎样反馈问题和查看回复？</h3>
+<p>1.1 及以上版本，点首页右上角的「反馈」，也可以点 ⓘ 后选「意见反馈」。写下遇到的问题或希望改进的地方，点纸飞机发送。回到同一页面查看回复，也可以下拉刷新。消息按日期分组，最新的排在前面。首页「反馈」上的红点表示有新回复。</p>
+<p>网络中断时，未发送的内容会留在这次打开的应用里。先刷新确认是否已经送达，再决定是否重发。换机或卸载后无法找回原会话。1.0 版本请通过邮件联系开发者。</p>
 <h3>联系开发者</h3>
 <p>语音日历开发者 Renbin · <a href="mailto:656766786@qq.com">656766786@qq.com</a></p><p>问题反馈请注明设备系统和操作步骤，避免附带真实行程、联系人或录音。</p>
-<section id="privacy"><h2>隐私政策</h2><small>2026 年 12 月 16 日更新　·　适用于语音日历 1.0 本机识别版</small>
-<p>应用无需注册。我们不通过应用把你的录音、转写、日程、日历或位置发送给开发者或广告平台。应用未接入第三方广告或行为分析 SDK。</p>
-<h3>语音与日程</h3>
-<p>点语音录入时才请求麦克风和语音识别权限。在支持的设备上使用 Apple 的本机普通话识别，应用不保存录音。应用在本机按时间表达拆分日程，转写文字和日程草稿不发送给第三方模型。只有你确认的日程内容、备注、时间、重复规则和提醒设置才会保存在本机应用数据中。你可以随时编辑或长按删除日程，删除应用会移除本地应用数据。系统备份行为取决于设备和 Apple 账户设置。</p>
+<section id="privacy"><h2>隐私政策</h2><small>2026 年 12 月 21 日更新　·　适用于语音日历 1.0 和 1.1</small>
+<p>无需注册。日程在 iPhone 上解析和保存。应用不出售个人信息，不做广告跟踪。</p>
+<h3>语音识别</h3>
+<p><strong>1.0 版</strong>仅使用 Apple 本机普通话听写。<strong>1.1 版</strong>新增可选的讯飞在线听写。首次使用时可以选「同意并开始」或「仅用本机」，也可以取消并改用键盘。</p>
+<p><strong>在线听写</strong>　同意后，当次录音会经加密连接发送到专用语音服务器（47.82.72.156），再转给科大讯飞识别，文字返回手机。应用和中转服务不保存录音，中转服务不保存转写文字。不会附上已有日程、输入框原文、设备标识或反馈会话编号。为防滥用，语音服务器在内存中按 IP 地址统计每小时请求数，按天保存总次数。</p>
+<p>根据<a href="https://www.xfyun.cn/doc/policy/SparkInterfacePolicy.html" rel="noreferrer">讯飞服务协议第 4.3 条</a>，讯飞及其关联公司可能在加密、去标识化或匿名化处理后使用输入和输出改进服务。详情见<a href="https://www.xfyun.cn/doc/policy/privacy.html" rel="noreferrer">讯飞隐私政策</a>。请避免说出敏感信息。随时可在「帮助与隐私」关闭「讯飞语音识别」，停止后续在线听写。</p>
+<p><strong>本机听写</strong>　选择「仅用本机」或在线连接未能建立时，应用会在支持的设备上尝试本机普通话听写。此时不上传语音。设备不支持时可以打字或手动添加。</p>
+<h3>日程与提醒</h3>
+<p>确认后，标题、时间、备注、重复规则和提醒设置保存在本机。可随时修改或长按日程删除。卸载会移除应用的本地数据，系统备份取决于你的设备和 Apple 账户设置。</p>
 <h3>可选的系统功能</h3>
 <p>启用通知或闹钟时，系统会使用日程标题和时间安排提醒。你可以在系统设置中控制权限和锁屏显示。你可以在 iPhone 设置中撤回麦克风、语音识别、通知或闹钟权限。选择另存到系统日历时，由你在系统界面决定是否添加。系统日历可能按所选账户的同步设置处理副本。在语音日历里修改或删除日程不会影响该副本，需要时请在系统日历里单独删除。</p>
+<h3>应用内意见反馈（1.1 起，可选）</h3>
+<p>使用语音、查看日程或打开帮助无需发送反馈。第一次点「发送反馈」时，应用会为这个会话在本机生成随机编号。只向开发者的反馈服务 renruogu.top 提交你输入的留言、应用版本和随机会话编号，不自动附带日程、录音、识别文字、联系人、机型或操作系统版本。请不要在留言中填写个人行程、密码或其他敏感信息。</p>
+<p>开发者的服务器会按会话保存留言和回复、发送时间、版本及回复已读状态，以便答复和跟进。已有反馈会话时，重新打开应用、进入意见反馈或刷新会通过加密连接查询回复，显示回复后会同步已读状态。服务器在处理请求时会接触 IP 地址等连接信息。该随机编号仅用于匹配会话，同一会话中的留言可以关联。请勿分享会话编号。</p>
+<p>开发者会在本地对留言进行主题归类及统计，结合产品数据改进功能。日常统计不保留留言正文，也不用于广告或跨应用跟踪。会话记录保存在反馈服务中，卸载会清除本机会话凭据，不会自动删除服务器上的记录。如需删除反馈，请在原会话中提出。如果无法访问原会话，请通过下面的邮箱联系开发者。</p>
 <h3>商店统计与支持</h3>
 <p>开发者可能查看 Apple 提供的汇总下载、收入、使用和崩溃统计。你可以在系统设置中管理是否向开发者共享相关分析。通过邮件反馈时，开发者会收到你的邮箱及主动提供的信息，仅用于处理问题，在不再需要时删除。隐私咨询、个人信息请求或删除请求请联系开发者 Renbin，邮箱为 <a href="mailto:656766786@qq.com">656766786@qq.com</a>。</p>
 <h3>访问本网页</h3>
