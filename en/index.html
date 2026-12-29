@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Voice Calendar · Help</title>
+<title>Voice Calendar · Schedule by voice and get help</title>
+<meta name="description" content="Tell Voice Calendar about a meeting as you would an assistant. Review the time and reminder, then tap Save.">
 <style>
 :root{color-scheme:dark;--canvas:#101113;--surface:#1c1d20;--ink:#f7f5ef;--muted:#aeaeb2;--gold:#e4c58e}
 body{margin:0 auto;padding:32px 24px 80px;max-width:700px;font:17px/1.78 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--ink);background:var(--canvas);overflow-wrap:anywhere}
@@ -19,10 +20,50 @@ section{border-top:1px solid #3a3a3e;margin-top:34px}
 small{color:var(--muted)}
 strong{font-weight:650}
 h2,section{scroll-margin-top:20px}
-</style></head><body>
-<nav aria-label="Languages"><a lang="zh-Hans" href="../index.html">简体中文</a><a lang="zh-Hant" href="../zh-Hant/index.html">繁體中文</a><a lang="en" href="../en/index.html">English</a></nav>
-<nav><span>Voice Calendar</span><a href="index.html#support">Help</a><a href="privacy.html">Privacy</a></nav>
-<header><p>Voice Calendar · iPhone</p><h1>Plan several events in one go.</h1><p>“Tomorrow at 9 AM team meeting, then at 3:30 PM pick up a package.” Review both events before you save.</p></header>
+</style>
+<link rel="stylesheet" href="../business/demo.css">
+<style>
+#demo h1{letter-spacing:-.035em;line-height:1.13;font-size:clamp(35px,4.2vw,50px);text-wrap:balance}
+#demo .region{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;color:#ddd5c6;font-size:15px}
+.region select{min-height:42px;cursor:pointer;background:#28272a;color:#f6dfb9;padding:4px 12px;border:1px solid #716653;border-radius:10px;font:inherit}
+.region select:focus-visible{outline:3px solid #f9dfa9;outline-offset:4px}
+#demo .actions{margin-top:18px;gap:12px 18px}
+#demo .actions a{font-size:15px}
+@media(max-width:420px){#demo h1{font-size:clamp(28px,8vw,34px)}#demo blockquote{font-size:18px}#demo .explain{font-size:16px}.region select{padding:4px 6px}}
+</style>
+<script defer src="../business/regions.js?v=e2dec29"></script>
+<script defer src="../business/play.js"></script>
+</head><body>
+<nav aria-label="Languages"><a lang="zh-Hans" href="../index.html">简体中文</a><a lang="zh-Hant" href="../zh-Hant/index.html">繁體中文</a><a aria-current="page" lang="en" href="../en/index.html">English</a></nav>
+<nav><span><svg aria-hidden="true" width="29" height="26" viewBox="0 0 29 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 11v4m5-8v12m5-16v20m5-14v8m5-11v14m5-9v4"/></svg>Voice Calendar</span><a href="index.html#support">Help</a><a href="privacy.html">Privacy</a></nav>
+<header id="demo">
+  <div class="pitch">
+    <p>Voice Calendar for iPhone</p>
+    <h1>Tell your phone<br><span>like you’d tell an assistant.</span></h1>
+    <blockquote>“Tomorrow at 3:30 PM, meet with Alex. Remind me 10 minutes before.”</blockquote>
+    <p class="explain">Voice Calendar fills in the time and reminder. Check the details and tap Save. English dictation requires on-device speech recognition on your iPhone.</p>
+    <div class="region"><label for="region">English demo</label>
+      <select id="region" aria-controls="example" disabled>
+        <option value="US">United States</option>
+        <option value="GB">United Kingdom</option>
+        <option value="CA">Canada</option>
+        <option value="AU">Australia</option>
+      </select>
+    </div>
+    <div class="actions">
+      <button type="button" hidden id="play" aria-controls="example"><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M1 1.7Q1 .2 2.5 1l10 6q1.6 1 0 2l-10 6Q1 15.8 1 14.3Z"/></svg>Watch 15s demo</button>
+      <a href="https://apps.apple.com/app/id6764611982" rel="noreferrer">View on the App Store ↗</a>
+    </div>
+  </div>
+  <figure>
+    <video id="example" aria-label="Add a 3:30 PM meeting with Alex and a reminder by voice" aria-describedby="demo-note" controls playsinline preload="none" width="1080" height="1920" poster="../business/en-US.jpg?v=e2dec29">
+      <source src="../business/en-US.mp4?v=e2dec29" type="video/mp4">
+      <track kind="captions" src="../business/en-US.vtt?v=e2dec29" srclang="en-US" label="English (United States)">
+      <a href="../business/en-US.mp4?v=e2dec29">Watch the 15-second demo</a>
+    </video>
+    <figcaption id="demo-note">AI voice · Recorded dictation replay<br>Wait times shortened</figcaption>
+  </figure>
+</header>
 <main id="support">
 <h2>Using Voice Calendar</h2>
 <p>Version 1.2 adds English and Traditional Chinese. Earlier versions have a Simplified Chinese interface and support Mandarin. Check your version in the App Store.</p>
